@@ -1,0 +1,1 @@
+Movie ticket reservation is client application built using Angular 17 framework. This application is client application used for [movie-ticket-reservation-backend](https://github.com/lmicovic/movie-ticket-reservation-client/wiki/link) application.
